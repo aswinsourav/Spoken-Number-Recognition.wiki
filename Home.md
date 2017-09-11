@@ -1,5 +1,6 @@
 ## Speech Recognition Architecture:
 The below diagram illustrates the architecture of the project.
+
 ![](https://github.com/aswinsourav/Spoken-Number-Recognition/blob/master/architecture.PNG)
 
 ## Long-Short Term Memory (LSTM):
@@ -15,7 +16,20 @@ Ref: http://colah.github.io/posts/2015-08-Understanding-LSTMs/
 The LSTM architecture described above has the ability to see the current input Xt and past outputs ht-1. But this cannot see the future inputs Xt+1 to decide the current out ht. To overcome this drawback, we stack together two LSTM networks of opposite directions to the same output. By this structure, the output layer can get information from past and future states.
 ![](https://github.com/aswinsourav/Spoken-Number-Recognition/blob/master/bi-rnn.png)
 
-Results:
+## Tensorflow-Graph:
 
+![](https://github.com/aswinsourav/Spoken-Number-Recognition/blob/master/graph.png)
+
+## Results:
+
+### Train Accuracy:
+
+![](https://github.com/aswinsourav/Spoken-Number-Recognition/blob/master/accuracy_train.png)
+
+### Validation Accuracy:
+
+![](https://github.com/aswinsourav/Spoken-Number-Recognition/blob/master/accuracy_valid.png)
+
+### Confusion Matrix:
 
 
