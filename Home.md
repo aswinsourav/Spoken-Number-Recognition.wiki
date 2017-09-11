@@ -32,4 +32,4 @@ The LSTM architecture described above has the ability to see the current input X
 
 ### Confusion Matrix:
 
-
+https://github.com/aswinsourav/Spoken-Number-Recognition/blob/master/accuracy_chart.png
